@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ThuVien.UngDungKhach/1.0.0": {
+        "dependencies": {
+          "ThuVien.HopDong": "1.0.0"
+        },
+        "runtime": {
+          "ThuVien.UngDungKhach.dll": {}
+        }
+      },
+      "ThuVien.HopDong/1.0.0": {
+        "runtime": {
+          "ThuVien.HopDong.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ThuVien.UngDungKhach/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ThuVien.HopDong/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

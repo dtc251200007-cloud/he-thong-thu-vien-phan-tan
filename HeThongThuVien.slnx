@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/ma-nguon/">
+    <Project Path="ma-nguon/ThuVien.Api/ThuVien.Api.csproj" />
+    <Project Path="ma-nguon/ThuVien.DuLieu/ThuVien.DuLieu.csproj" />
+    <Project Path="ma-nguon/ThuVien.HopDong/ThuVien.HopDong.csproj" />
+    <Project Path="ma-nguon/ThuVien.UngDungKhach/ThuVien.UngDungKhach.csproj" />
+    <Project Path="ma-nguon/ThuVien.XuLyDatMuon/ThuVien.XuLyDatMuon.csproj" />
+  </Folder>
+</Solution>
